@@ -5,8 +5,3 @@ target = "x86_64-pc-windows-gnullvm"
 [target.x86_64-pc-windows-gnullvm]
 linker = "rust-lld"
 rustflags = ["-C", "linker-flavor=ld.lld", "-C", "link-self-contained=yes"]
-
-# Build scripts run on the host (x86_64-pc-windows-gnu): link them with the toolchain's bundled MinGW runtime too,
-# so another GCC on PATH (CI runners have one) is not picked up with its own, incompatible libraries.
-[target.x86_64-pc-windows-gnu]
-rustflags = ["-C", "link-self-contained=yes"]

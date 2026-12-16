@@ -108,7 +108,38 @@ pub fn data_dir() -> PathBuf {
             return PathBuf::from(d);
         }
     }
-    std::env::current_exe().ok().and_then(|p| p.parent().map(|d| d.join("LCDStudio-data"))).unwrap_or_else(|| "LCDStudio-data".into())
+    // Portable mode: an `LCDStudio-data` folder next to the exe. Otherwise one folder per Windows user, shared by every
+    // copy and version of the app, so a new download finds the backup, design and number maps of the screen.
+    let beside = std::env::current_exe().ok().and_then(|p| p.parent().map(|d| d.join("LCDStudio-data")));
+    if let Some(b) = beside.as_ref().filter(|b| b.join("backups").is_dir()) {
+        return b.clone();
+    }
+    match std::env::var("LOCALAPPDATA") {
+        Ok(l) if !l.is_empty() => PathBuf::from(l).join("LCDStudio"),
+        _ => beside.unwrap_or_else(|| "LCDStudio-data".into()),
+    }
+}
+
+/// Copy backups, number maps and saved images from another LCD Studio data folder (never overwrites a file).
+fn import_data_folder(from: &Path, to: &Path) -> Result<usize, String> {
+    let mut n = 0;
+    for sub in ["backups", "maps", "images"] {
+        let Ok(rd) = std::fs::read_dir(from.join(sub)) else { continue };
+        std::fs::create_dir_all(to.join(sub)).map_err(|e| e.to_string())?;
+        for e in rd.flatten() {
+            let p = e.path();
+            let ok = matches!(p.extension().and_then(|x| x.to_str()), Some("bin" | "json"));
+            let dst = to.join(sub).join(e.file_name());
+            if ok && p.is_file() && !dst.exists() {
+                std::fs::copy(&p, &dst).map_err(|e| e.to_string())?;
+                n += 1;
+            }
+        }
+    }
+    if n == 0 {
+        return Err("nothing new there: pick the LCDStudio-data folder of the other copy (it holds backups, maps, images)".into());
+    }
+    Ok(n)
 }
 
 fn font_list(dir: &Path) -> Vec<String> {
@@ -938,8 +969,23 @@ impl StudioApp {
                 if d.job.is_none() {
                     if !d.backup_known {
                         let backups = Backups { dir: self.device.backups_dir.clone() }.all();
-                        if ui.button("Import a backup file…")
-                            .on_hover_text("A backup .bin of this screen's original layout (0xA0000 bytes), e.g. from another PC's LCDStudio-data\\backups")
+                        if ui.button("Import from another copy…")
+                            .on_hover_text("Pick the LCDStudio-data folder of the LCD Studio copy that made this screen's backup \
+                                            (usually next to its LCDStudio.exe). Copies its backups, number maps and saved designs.")
+                            .clicked() {
+                            if let Some(dir) = rfd::FileDialog::new().set_title("The other copy's LCDStudio-data folder").pick_folder() {
+                                let dir = if dir.join("LCDStudio-data").is_dir() { dir.join("LCDStudio-data") } else { dir };
+                                match import_data_folder(&dir, &self.data) {
+                                    Ok(n) => {
+                                        self.note = format!("Imported {n} files. Replug the screen if live values do not start.");
+                                        let _ = self.device.tx.send(Cmd::Refresh);
+                                    }
+                                    Err(e) => self.note = format!("Not imported: {e}"),
+                                }
+                            }
+                        }
+                        if ui.small_button("…or a backup file")
+                            .on_hover_text("A backup .bin of this screen's original layout (0xA0000 bytes), from another LCDStudio-data\\backups")
                             .clicked() {
                             if let Some(path) = rfd::FileDialog::new().add_filter("Backup", &["bin"]).pick_file() {
                                 let res = std::fs::read(&path).map_err(|e| e.to_string())

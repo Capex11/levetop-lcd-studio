@@ -14,7 +14,9 @@ While the screen gets live values or rotates pages, closing the window **hides L
 click the icon to open it again, right-click → *Quit* to stop. After quitting, the screen keeps the last page and its clock keeps running.
 Only one program can use the screen at a time, so close any other LCD tool first.
 
-Everything the app saves lives in **`LCDStudio-data\`** next to the exe:
+Everything the app saves lives in **`%LOCALAPPDATA%\LCDStudio\`**, shared by every copy and version of LCD Studio on
+this PC, so a newer download picks up where the old one left off. (Portable mode: if an `LCDStudio-data\` folder with a
+`backups\` folder sits next to the exe, that folder is used instead.)
 
 | Folder | Contents |
 |---|---|
@@ -23,7 +25,13 @@ Everything the app saves lives in **`LCDStudio-data\`** next to the exe:
 | `maps\` | which variable holds which digit, per pushed layout, so the feed knows what to send |
 | `images\` | an exact copy of every pushed design (`<hash>.bin` + `.json`), used by Repair and Check |
 
-Copy the whole folder along with the exe to keep everything on another PC.
+**Why the backup matters.** Every push is built on top of the screen's own original layout, so LCD Studio needs this
+screen's backup to push. You make it once, before the first push (the screen must still show its factory layout).
+After that the screen holds an LCD Studio design and a new backup can't be made, so keep the folder.
+
+**Another PC or an old copy?** Click **Import from another copy…** in the bottom bar and pick that copy's data folder
+(`LCDStudio-data` next to its exe, or its `%LOCALAPPDATA%\LCDStudio`). It copies the backups, number maps and saved designs.
+Without the map of the design on the screen, live values stay blank until you push again.
 
 ## Designing
 
@@ -55,7 +63,7 @@ GPU values need an NVIDIA card (NVML).
 
 *Restore factory layout* (bottom bar) writes the backup back (also resets the extra blocks the design used).
 
-Every push first saves the exact image it writes to `LCDStudio-data\images\<hash>.bin` (with a small `.json`: design name,
+Every push first saves the exact image it writes to `images\<hash>.bin` in the data folder (with a small `.json`: design name,
 pages, date). Repair uses these copies.
 
 ## Repair & check (🛠 Repair, top bar)

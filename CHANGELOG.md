@@ -26,6 +26,7 @@ First public release.
 - **🛠 Repair** (rescue mode) and **Check**.
   - Check compares every flash block with the saved image of the design on the screen.
   - Repair talks to the controller's USB bootloader (LEVETOP LT168B) and repairs a screen that stays black. No case opening, no programmer.
+- One data folder per Windows user (`%LOCALAPPDATA%\LCDStudio`), shared by every copy and version; **Import from another copy…** brings in backups, maps and saved designs.
 - A brightness floor, so the screen can't be dimmed to black.
 - Close to tray: while the screen gets live values or rotates pages, closing the window keeps LCD Studio running in the notification area.
 - `tools/lt168_boot.py`: standalone command-line rescue tool (check and repair over the bootloader).

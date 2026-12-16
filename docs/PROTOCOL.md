@@ -87,7 +87,7 @@ Variables are `0x0000–0x3FFF` (16-bit words); registers are `0x7000–0x71FF`.
   DISK `0x0024` (4 words each; the value sits in the last word for small numbers) ✅
 - `0x0500` drives the four "%" icons ✅
 
-**Custom layout variables:** `0x0100–0x011E`, one word per digit cell (LCD Studio saves which variable feeds which digit in `LCDStudio-data\maps\`) ✅
+**Custom layout variables:** `0x0100–0x011E`, one word per digit cell (LCD Studio saves which variable feeds which digit in its data folder, `maps\`) ✅
 
 ## 4. Flash
 

@@ -43,7 +43,8 @@ Everything here was worked out from scratch by talking to the screen. It is not 
 3. Pick a template (**Templates**), change what you like, click **Push to screen**.
 4. Keep LCD Studio running for live values and page rotation: closing the window hides it in the tray. The clock keeps running without it.
 
-Your designs, backups and saved images live in `LCDStudio-data\` next to the exe. Keep that folder.
+Your designs, backups and saved images live in `%LOCALAPPDATA%\LCDStudio`, shared by every copy and version on the PC.
+Keep that folder: the screen's backup is the base of every push and can only be made once, before the first push.
 
 Full guide: [docs/STUDIO.md](docs/STUDIO.md).
 

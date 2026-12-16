@@ -56,6 +56,8 @@ pub enum Cmd {
     Backup,
     /// Read-only: compare every block of the screen with the saved image of its design.
     Verify,
+    /// Read-only: look at the screen again (after data was imported).
+    Refresh,
 }
 
 #[derive(Serialize, Deserialize, Clone, Debug)]
@@ -584,6 +586,7 @@ impl Worker {
                 self.set(|st| st.rotation = v);
             }
             Cmd::Clock => Self::sync_clock(s)?,
+            Cmd::Refresh => self.on_connect(s)?,
             Cmd::AssignBackup(id) => {
                 let res = (|| -> Result<(), String> {
                     let data = self.backups.get(id)?.ok_or("no such backup")?;

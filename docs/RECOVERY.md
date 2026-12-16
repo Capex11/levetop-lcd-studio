@@ -16,8 +16,8 @@ Command line, if needed:
 
 ```
 python tools/lt168_boot.py info
-python tools/lt168_boot.py crc 0 0x20000 LCDStudio-data/images/<hash>.bin
-python tools/lt168_boot.py write LCDStudio-data/images/<hash>.bin --yes --len 0x20000
+python tools/lt168_boot.py crc 0 0x20000 "%LOCALAPPDATA%/LCDStudio/images/<hash>.bin"
+python tools/lt168_boot.py write "%LOCALAPPDATA%/LCDStudio/images/<hash>.bin" --yes --len 0x20000
 ```
 
 ## What happened
@@ -86,10 +86,10 @@ Rewriting block 0 took 27 s.
 - A write to block 0 that is cut off leaves the screen unable to start, but **the bootloader survives**, so it is recoverable over USB.
 - Never trust an acknowledgement's first byte alone: check the status byte and verify with a read-back checksum.
 - Identify the chip from the board before trusting a USB ID. `PID_268A` is shared across LEVETOP's bootloaders.
-- Keep the exact image of anything written. LCD Studio now saves every pushed image (`LCDStudio-data\images`).
+- Keep the exact image of anything written. LCD Studio now saves every pushed image (`%LOCALAPPDATA%\LCDStudio\images`).
 - The screen draws values only on pages 1–3, so LCD Studio now limits designs to 3 pages.
 
 ## Files
 
 - `tools/lt168_boot.py`: standalone rescue-mode tool (`info`, `crc`, `write`). LCD Studio's `studio-rs/src/rescue.rs` is the same protocol.
-- `LCDStudio-data\images\<hash>.bin`: exact copies of pushed designs, the source for a repair. `LCDStudio-data\backups\`: the screen's factory layout.
+- `%LOCALAPPDATA%\LCDStudio\images\<hash>.bin`: exact copies of pushed designs, the source for a repair. `...\LCDStudio\backups\`: the screen's factory layout.
