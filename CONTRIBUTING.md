@@ -23,6 +23,7 @@ Windows only. Use Git Bash. One-time setup:
 rustup toolchain install stable-x86_64-pc-windows-gnu
 rustup default stable-x86_64-pc-windows-gnu
 rustup target add x86_64-pc-windows-gnullvm
+rustup component add rust-mingw
 rustup component add rust-mingw --target x86_64-pc-windows-gnullvm
 ```
 

@@ -1,6 +1,6 @@
-# Build the portable native LCD Studio (Rust): dist\LCDStudio-native\LCDStudio.exe + dist\LCDStudio-native-portable.zip
+# Build the portable native LCD Studio (Rust): dist\LCDStudio-native\LCDStudio.exe (one file)
 # Run from the project root:  powershell -ExecutionPolicy Bypass -File tools\package_native.ps1
-# The zip holds only the app and its guides: no backups (they belong to one screen), no designs, no saved images.
+# Only the app: no backups (they belong to one screen), no designs, no saved images.
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
 Set-Location "$root\studio-rs"
@@ -16,11 +16,7 @@ Set-Location $root
 $out = "dist\LCDStudio-native"
 New-Item -ItemType Directory -Force $out | Out-Null
 Copy-Item "studio-rs\target-pkg\x86_64-pc-windows-gnullvm\release\lcd-studio.exe" "$out\LCDStudio.exe" -Force
-Copy-Item docs\STUDIO.md "$out\README.md" -Force
-Copy-Item docs\RECOVERY.md "$out\RECOVERY.md" -Force
-Copy-Item LICENSE "$out\LICENSE.txt" -Force
-Copy-Item THIRD-PARTY-LICENSES.md "$out\THIRD-PARTY-LICENSES.md" -Force
 $leak = Select-String -Path "$out\LCDStudio.exe" -Pattern ([regex]::Escape($HOME)) -SimpleMatch -Quiet
 if ($leak) { throw "the exe still contains this PC's user folder path" }
-Compress-Archive -Path "$out\LCDStudio.exe", "$out\README.md", "$out\RECOVERY.md", "$out\LICENSE.txt", "$out\THIRD-PARTY-LICENSES.md" -DestinationPath dist\LCDStudio-native-portable.zip -Force
-Write-Host "Built $out\LCDStudio.exe and dist\LCDStudio-native-portable.zip"
+# The exe is the whole app: its licence notices are built in (Help -> Licenses).
+Write-Host "Built $out\LCDStudio.exe"

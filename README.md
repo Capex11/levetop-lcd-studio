@@ -37,7 +37,7 @@ Everything here was worked out from scratch by talking to the screen. It is not 
 
 ## Quick start
 
-1. Download the zip from [Releases](https://github.com/Capex11/levetop-lcd-studio/releases/latest), unzip, run `LCDStudio.exe`.
+1. Download `LCDStudio.exe` from [Releases](https://github.com/Capex11/levetop-lcd-studio/releases/latest) and run it.
 2. Plug in the screen. The first time, click **Back up the screen first** (read-only, about 8 minutes). This copy of
    the screen's original layout lets you restore it at any time.
 3. Pick a template (**Templates**), change what you like, click **Push to screen**.
@@ -78,12 +78,13 @@ LCD Studio is written in Rust ([egui](https://github.com/emilk/egui)), in `studi
 cd studio-rs
 # Git Bash. Once: rustup toolchain install stable-x86_64-pc-windows-gnu
 #             rustup target add x86_64-pc-windows-gnullvm
+#             rustup component add rust-mingw
 #             rustup component add rust-mingw --target x86_64-pc-windows-gnullvm
 ./build.sh build --release
 ./build.sh test
 ```
 
-Portable package: `powershell -ExecutionPolicy Bypass -File tools\package_native.ps1` → `dist\LCDStudio-native-portable.zip`.
+Portable build: `powershell -ExecutionPolicy Bypass -File tools\package_native.ps1` → `dist\LCDStudio-native\LCDStudio.exe` (one file; licence notices are built in under Help).
 
 `tools/lt168_boot.py` is a standalone command-line version of Repair (Python 3, no packages); see [docs/RECOVERY.md](docs/RECOVERY.md).
 

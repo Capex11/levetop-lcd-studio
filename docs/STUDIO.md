@@ -7,7 +7,7 @@ Design pages, push them to the screen, and keep live PC stats flowing to it.
 
 | How | Command |
 |---|---|
-| Portable | Download the zip from [Releases](https://github.com/Capex11/levetop-lcd-studio/releases/latest), unzip it anywhere and run `LCDStudio.exe` (a native window, no installer). |
+| Portable | Download `LCDStudio.exe` from [Releases](https://github.com/Capex11/levetop-lcd-studio/releases/latest), put it in any folder and run it (a native window, no installer). |
 | From source | `cd studio-rs && ./build.sh build --release` (Rust; see [CONTRIBUTING.md](../CONTRIBUTING.md)) |
 
 While the screen gets live values or rotates pages, closing the window **hides LCD Studio in the notification area** (tray):
@@ -115,4 +115,4 @@ Variables start at 0x0100: one per digit cell (glyph offset 0 = blank, d+1 = dig
 powershell -ExecutionPolicy Bypass -File tools\package_native.ps1
 ```
 
-Produces `dist\LCDStudio-native\LCDStudio.exe` and `dist\LCDStudio-native-portable.zip` (the exe and its guides; no backups or designs).
+Produces `dist\LCDStudio-native\LCDStudio.exe`: one file, no backups or designs. Licence notices are built in (Help → Licenses).

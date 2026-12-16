@@ -1172,6 +1172,16 @@ impl StudioApp {
                     ui.end_row();
                 }
             });
+            ui.add_space(6.0);
+            ui.label(RichText::new(format!("LCD Studio {} · github.com/Capex11/levetop-lcd-studio", env!("CARGO_PKG_VERSION")))
+                .weak());
+            ui.collapsing("Licenses", |ui| {
+                egui::ScrollArea::vertical().max_height(260.0).show(ui, |ui| {
+                    ui.label(RichText::new(include_str!("../../LICENSE")).monospace().small());
+                    ui.separator();
+                    ui.label(RichText::new(include_str!("../../THIRD-PARTY-LICENSES.md")).monospace().small());
+                });
+            });
         });
         self.help_open = open;
     }
