@@ -1,0 +1,195 @@
+{
+ "name": "GPU focus",
+ "fonts": {
+  "big": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 64,
+   "color": "#ffe8e0"
+  },
+  "med": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 34,
+   "color": "#ffd9c0"
+  },
+  "small": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 25,
+   "color": "#ffe0d0"
+  }
+ },
+ "pages": [
+  {
+   "name": "GPU",
+   "background": {
+    "type": "gradient",
+    "color": "#1a0a0a",
+    "color2": "#050202",
+    "style": "radial",
+    "preset": "none"
+   },
+   "elements": [
+    {
+     "type": "shape",
+     "kind": "ring",
+     "x": 30,
+     "y": 30,
+     "w": 420,
+     "h": 420,
+     "color": "#2a1414",
+     "width": 10,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "arc",
+     "x": 30,
+     "y": 30,
+     "w": 420,
+     "h": 420,
+     "color": "#ff4d4d",
+     "width": 10,
+     "radius": 0,
+     "start": 135,
+     "end": 405
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 240,
+     "y": 120,
+     "size": 22,
+     "color": "#ff4d4d",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 8
+    },
+    {
+     "type": "value",
+     "stat": "gpu_temp",
+     "font": "big",
+     "x": 262,
+     "y": 150,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "°C",
+     "unit_size": 30,
+     "unit_color": "#ff4d4d",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "TEMPERATURE",
+     "x": 240,
+     "y": 230,
+     "size": 12,
+     "color": "#8a6a6a",
+     "file": "bahnschrift.ttf",
+     "weight": "Regular",
+     "anchor": "ms",
+     "spacing": 3
+    },
+    {
+     "type": "bar",
+     "stat": "gpu",
+     "x": 140,
+     "y": 262,
+     "w": 200,
+     "h": 14,
+     "color": "#ffb547",
+     "color2": "#ff4d4d",
+     "track": "#2a1a1a",
+     "max": 100
+    },
+    {
+     "type": "text",
+     "text": "LOAD",
+     "x": 120,
+     "y": 275,
+     "size": 13,
+     "color": "#8a6a6a",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "rs",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "small",
+     "x": 382,
+     "y": 255,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 14,
+     "unit_color": "#ffb547",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "POWER",
+     "x": 196,
+     "y": 330,
+     "size": 13,
+     "color": "#8a6a6a",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "rs",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "gpu_w",
+     "font": "med",
+     "x": 282,
+     "y": 305,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "W",
+     "unit_size": 22,
+     "unit_color": "#ffb547",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "VRAM",
+     "x": 196,
+     "y": 382,
+     "size": 13,
+     "color": "#8a6a6a",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "rs",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "vram_gb",
+     "font": "small",
+     "x": 270,
+     "y": 362,
+     "digits": 3,
+     "decimals": 1,
+     "zero_pad": false,
+     "unit": "GB",
+     "unit_size": 15,
+     "unit_color": "#ffb547",
+     "well": false
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

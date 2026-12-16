@@ -1,0 +1,154 @@
+{
+ "name": "Ember Clock",
+ "fonts": {
+  "clock": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 104,
+   "color": "#ff2e17"
+  },
+  "date": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 36,
+   "color": "#ffb347"
+  },
+  "small": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 30,
+   "color": "#ffb347"
+  }
+ },
+ "pages": [
+  {
+   "name": "Ember",
+   "background": {
+    "type": "gradient",
+    "color": "#160606",
+    "color2": "#000000",
+    "style": "radial",
+    "preset": "embers",
+    "accent": "#ff6a20"
+   },
+   "elements": [
+    {
+     "type": "clock",
+     "font": "clock",
+     "x": 81,
+     "y": 145,
+     "hours": "12"
+    },
+    {
+     "type": "value",
+     "stat": "date_d",
+     "font": "date",
+     "x": 212,
+     "y": 256,
+     "digits": 2,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "",
+     "unit_size": 20,
+     "unit_color": "#ffffff",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "/",
+     "x": 240,
+     "y": 286,
+     "size": 34,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 0
+    },
+    {
+     "type": "value",
+     "stat": "date_mo",
+     "font": "date",
+     "x": 313,
+     "y": 256,
+     "digits": 2,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "",
+     "unit_size": 20,
+     "unit_color": "#ffffff",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 140,
+     "y": 322,
+     "w": 200,
+     "h": 2,
+     "color": "#5a1a0a",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "small",
+     "x": 211,
+     "y": 344,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 14,
+     "unit_color": "#ff2e17",
+     "well": false
+    },
+    {
+     "type": "value",
+     "stat": "gpu_temp",
+     "font": "small",
+     "x": 311,
+     "y": 344,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "°C",
+     "unit_size": 14,
+     "unit_color": "#ff2e17",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 190,
+     "y": 392,
+     "size": 14,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 3
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 292,
+     "y": 392,
+     "size": 14,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 3
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

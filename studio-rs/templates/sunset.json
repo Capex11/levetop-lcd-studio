@@ -1,0 +1,161 @@
+{
+ "name": "Sunset",
+ "fonts": {
+  "big": {
+   "file": "bahnschrift.ttf",
+   "weight": "Light",
+   "size": 80,
+   "color": "#ffffff"
+  },
+  "med": {
+   "file": "bahnschrift.ttf",
+   "weight": "Light",
+   "size": 34,
+   "color": "#ffffff"
+  },
+  "small": {
+   "file": "bahnschrift.ttf",
+   "weight": "Light",
+   "size": 20,
+   "color": "#fff4ea"
+  }
+ },
+ "pages": [
+  {
+   "name": "Sunset",
+   "background": {
+    "type": "gradient",
+    "color": "#ff8a4c",
+    "color2": "#3c1a6e",
+    "style": "linear",
+    "preset": "none"
+   },
+   "elements": [
+    {
+     "type": "clock",
+     "font": "big",
+     "x": 117,
+     "y": 120
+    },
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 112,
+     "y": 268,
+     "size": 13,
+     "color": "#ffe3d0",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 3
+    },
+    {
+     "type": "bar",
+     "stat": "cpu",
+     "x": 160,
+     "y": 256,
+     "w": 180,
+     "h": 8,
+     "color": "#ffffff",
+     "color2": "#ffd2b0",
+     "track": "#6a2a48",
+     "max": 100
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "small",
+     "x": 386,
+     "y": 250,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 13,
+     "unit_color": "#ffe3d0",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 112,
+     "y": 302,
+     "size": 13,
+     "color": "#ffe3d0",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 3
+    },
+    {
+     "type": "bar",
+     "stat": "gpu",
+     "x": 160,
+     "y": 290,
+     "w": 180,
+     "h": 8,
+     "color": "#ffffff",
+     "color2": "#ffd2b0",
+     "track": "#5a2a50",
+     "max": 100
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "small",
+     "x": 386,
+     "y": 284,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 13,
+     "unit_color": "#ffe3d0",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "RAM",
+     "x": 112,
+     "y": 336,
+     "size": 13,
+     "color": "#ffe3d0",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 3
+    },
+    {
+     "type": "bar",
+     "stat": "ram",
+     "x": 160,
+     "y": 324,
+     "w": 180,
+     "h": 8,
+     "color": "#ffffff",
+     "color2": "#ffd2b0",
+     "track": "#4a2a58",
+     "max": 100
+    },
+    {
+     "type": "value",
+     "stat": "ram",
+     "font": "small",
+     "x": 386,
+     "y": 318,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 13,
+     "unit_color": "#ffe3d0",
+     "well": false
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "name": "Network",
+ "fonts": {
+  "big": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 40,
+   "color": "#ffffff"
+  },
+  "med": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 34,
+   "color": "#c8e1ff"
+  },
+  "small": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 25,
+   "color": "#e1e6f5"
+  }
+ },
+ "pages": [
+  {
+   "name": "Network",
+   "background": {
+    "type": "gradient",
+    "color": "#0a1424",
+    "color2": "#04060c",
+    "style": "linear",
+    "preset": "none"
+   },
+   "elements": [
+    {
+     "type": "text",
+     "text": "NETWORK",
+     "x": 240,
+     "y": 110,
+     "size": 18,
+     "color": "#9aa8cc",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 6
+    },
+    {
+     "type": "text",
+     "text": "DOWN",
+     "x": 150,
+     "y": 170,
+     "size": 14,
+     "color": "#35d6ff",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "net_down_mbs",
+     "font": "big",
+     "x": 330,
+     "y": 182,
+     "digits": 4,
+     "decimals": 1,
+     "zero_pad": false,
+     "unit": "MB/s",
+     "unit_size": 18,
+     "unit_color": "#35d6ff",
+     "well": false
+    },
+    {
+     "type": "bar",
+     "stat": "net_down_mbs",
+     "x": 120,
+     "y": 240,
+     "w": 240,
+     "h": 10,
+     "color": "#35d6ff",
+     "color2": "#ffffff",
+     "track": "#283250",
+     "max": 125
+    },
+    {
+     "type": "text",
+     "text": "UP",
+     "x": 150,
+     "y": 290,
+     "size": 14,
+     "color": "#ff5fd2",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "net_up_mbs",
+     "font": "big",
+     "x": 330,
+     "y": 302,
+     "digits": 4,
+     "decimals": 1,
+     "zero_pad": false,
+     "unit": "MB/s",
+     "unit_size": 18,
+     "unit_color": "#ff5fd2",
+     "well": false
+    },
+    {
+     "type": "bar",
+     "stat": "net_up_mbs",
+     "x": 120,
+     "y": 360,
+     "w": 240,
+     "h": 10,
+     "color": "#ff5fd2",
+     "color2": "#ffffff",
+     "track": "#283250",
+     "max": 50
+    },
+    {
+     "type": "clock",
+     "font": "small",
+     "x": 205,
+     "y": 400
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

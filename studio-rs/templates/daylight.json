@@ -1,0 +1,200 @@
+{
+ "name": "Daylight",
+ "fonts": {
+  "big": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 46,
+   "color": "#1b2333"
+  },
+  "med": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 34,
+   "color": "#1b2333"
+  },
+  "small": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 25,
+   "color": "#1b2333"
+  }
+ },
+ "pages": [
+  {
+   "name": "Light",
+   "background": {
+    "type": "gradient",
+    "color": "#f4f6fa",
+    "color2": "#c9d1de",
+    "style": "radial",
+    "preset": "dots",
+    "accent": "#d9dee8"
+   },
+   "elements": [
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 100,
+     "y": 144,
+     "size": 14,
+     "color": "#7a869c",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "big",
+     "x": 180,
+     "y": 150,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 20,
+     "unit_color": "#2f6bff",
+     "well": false
+    },
+    {
+     "type": "bar",
+     "stat": "cpu",
+     "x": 100,
+     "y": 206,
+     "w": 110,
+     "h": 6,
+     "color": "#2f6bff",
+     "color2": "#7aa2ff",
+     "track": "#d5dbe6",
+     "max": 100
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 280,
+     "y": 144,
+     "size": 14,
+     "color": "#7a869c",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "big",
+     "x": 360,
+     "y": 150,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 20,
+     "unit_color": "#2f6bff",
+     "well": false
+    },
+    {
+     "type": "bar",
+     "stat": "gpu",
+     "x": 280,
+     "y": 206,
+     "w": 110,
+     "h": 6,
+     "color": "#2f6bff",
+     "color2": "#7aa2ff",
+     "track": "#d5dbe6",
+     "max": 100
+    },
+    {
+     "type": "text",
+     "text": "RAM",
+     "x": 100,
+     "y": 264,
+     "size": 14,
+     "color": "#7a869c",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "ram",
+     "font": "big",
+     "x": 180,
+     "y": 270,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 20,
+     "unit_color": "#2f6bff",
+     "well": false
+    },
+    {
+     "type": "bar",
+     "stat": "ram",
+     "x": 100,
+     "y": 326,
+     "w": 110,
+     "h": 6,
+     "color": "#2f6bff",
+     "color2": "#7aa2ff",
+     "track": "#d5dbe6",
+     "max": 100
+    },
+    {
+     "type": "text",
+     "text": "DISK",
+     "x": 280,
+     "y": 264,
+     "size": 14,
+     "color": "#7a869c",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "disk",
+     "font": "big",
+     "x": 360,
+     "y": 270,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 20,
+     "unit_color": "#2f6bff",
+     "well": false
+    },
+    {
+     "type": "bar",
+     "stat": "disk",
+     "x": 280,
+     "y": 326,
+     "w": 110,
+     "h": 6,
+     "color": "#2f6bff",
+     "color2": "#7aa2ff",
+     "track": "#d5dbe6",
+     "max": 100
+    },
+    {
+     "type": "clock",
+     "font": "med",
+     "x": 182,
+     "y": 382
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

@@ -1,0 +1,340 @@
+{
+ "name": "All stats",
+ "fonts": {
+  "big": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 44,
+   "color": "#ffffff"
+  },
+  "med": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 34,
+   "color": "#c8e1ff"
+  },
+  "small": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 26,
+   "color": "#e1e6f5"
+  }
+ },
+ "pages": [
+  {
+   "name": "Stats",
+   "background": {
+    "type": "gradient",
+    "color": "#0e1220",
+    "color2": "#05070c",
+    "style": "radial",
+    "preset": "none"
+   },
+   "elements": [
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 96,
+     "y": 114,
+     "size": 14,
+     "color": "#8a95b3",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "small",
+     "x": 330,
+     "y": 92,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 14,
+     "unit_color": "#35d6ff",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 96,
+     "y": 125,
+     "w": 288,
+     "h": 1,
+     "color": "#1e2538",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "CPU CLOCK",
+     "x": 96,
+     "y": 151,
+     "size": 14,
+     "color": "#8a95b3",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "cpu_ghz",
+     "font": "small",
+     "x": 330,
+     "y": 129,
+     "digits": 2,
+     "decimals": 1,
+     "zero_pad": false,
+     "unit": "GHz",
+     "unit_size": 14,
+     "unit_color": "#35d6ff",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 96,
+     "y": 162,
+     "w": 288,
+     "h": 1,
+     "color": "#1e2538",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 96,
+     "y": 188,
+     "size": 14,
+     "color": "#8a95b3",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "small",
+     "x": 330,
+     "y": 166,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 14,
+     "unit_color": "#7cff6b",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 96,
+     "y": 199,
+     "w": 288,
+     "h": 1,
+     "color": "#1e2538",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "GPU TEMP",
+     "x": 96,
+     "y": 225,
+     "size": 14,
+     "color": "#8a95b3",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "gpu_temp",
+     "font": "small",
+     "x": 330,
+     "y": 203,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "°C",
+     "unit_size": 14,
+     "unit_color": "#7cff6b",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 96,
+     "y": 236,
+     "w": 288,
+     "h": 1,
+     "color": "#1e2538",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "GPU POWER",
+     "x": 96,
+     "y": 262,
+     "size": 14,
+     "color": "#8a95b3",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "gpu_w",
+     "font": "small",
+     "x": 330,
+     "y": 240,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "W",
+     "unit_size": 14,
+     "unit_color": "#7cff6b",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 96,
+     "y": 273,
+     "w": 288,
+     "h": 1,
+     "color": "#1e2538",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "RAM",
+     "x": 96,
+     "y": 299,
+     "size": 14,
+     "color": "#8a95b3",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "ram_gb",
+     "font": "small",
+     "x": 330,
+     "y": 277,
+     "digits": 3,
+     "decimals": 1,
+     "zero_pad": false,
+     "unit": "GB",
+     "unit_size": 14,
+     "unit_color": "#ffb547",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 96,
+     "y": 310,
+     "w": 288,
+     "h": 1,
+     "color": "#1e2538",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "DOWNLOAD",
+     "x": 96,
+     "y": 336,
+     "size": 14,
+     "color": "#8a95b3",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "net_down_mbs",
+     "font": "small",
+     "x": 330,
+     "y": 314,
+     "digits": 4,
+     "decimals": 1,
+     "zero_pad": false,
+     "unit": "MB/s",
+     "unit_size": 14,
+     "unit_color": "#ff5fd2",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 96,
+     "y": 347,
+     "w": 288,
+     "h": 1,
+     "color": "#1e2538",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "UPLOAD",
+     "x": 96,
+     "y": 373,
+     "size": 14,
+     "color": "#8a95b3",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "net_up_mbs",
+     "font": "small",
+     "x": 330,
+     "y": 351,
+     "digits": 4,
+     "decimals": 1,
+     "zero_pad": false,
+     "unit": "MB/s",
+     "unit_size": 14,
+     "unit_color": "#ff5fd2",
+     "well": false
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

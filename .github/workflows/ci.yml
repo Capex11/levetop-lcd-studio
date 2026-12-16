@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  studio:
+    name: Build and test LCD Studio
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+        working-directory: studio-rs
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rust (GNU host, gnullvm target)
+        run: |
+          rustup toolchain install stable-x86_64-pc-windows-gnu --profile minimal
+          rustup default stable-x86_64-pc-windows-gnu
+          rustup target add x86_64-pc-windows-gnullvm
+          rustup component add rust-mingw --target x86_64-pc-windows-gnullvm
+      - name: Test
+        run: ./build.sh test
+      - name: Build release
+        run: ./build.sh build --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LCDStudio-exe
+          path: studio-rs/target/x86_64-pc-windows-gnullvm/release/lcd-studio.exe
+          retention-days: 14

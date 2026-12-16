@@ -1,0 +1,114 @@
+{
+ "name": "Date & time",
+ "fonts": {
+  "big": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 96,
+   "color": "#ffffff"
+  },
+  "med": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 32,
+   "color": "#7fe3ff"
+  },
+  "small": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 26,
+   "color": "#9fb8d0"
+  }
+ },
+ "pages": [
+  {
+   "name": "Time",
+   "background": {
+    "type": "gradient",
+    "color": "#0b1624",
+    "color2": "#02050a",
+    "style": "radial",
+    "preset": "rings",
+    "accent": "#1c3550"
+   },
+   "elements": [
+    {
+     "type": "clock",
+     "font": "big",
+     "x": 103,
+     "y": 150
+    },
+    {
+     "type": "value",
+     "stat": "time_s",
+     "font": "small",
+     "x": 380,
+     "y": 196,
+     "digits": 2,
+     "decimals": 0,
+     "zero_pad": true,
+     "unit": "",
+     "unit_size": 12,
+     "unit_color": "#5a7a99",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "DATE",
+     "x": 240,
+     "y": 292,
+     "size": 13,
+     "color": "#5a7a99",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 5
+    },
+    {
+     "type": "value",
+     "stat": "date_d",
+     "font": "med",
+     "x": 230,
+     "y": 304,
+     "digits": 2,
+     "decimals": 0,
+     "zero_pad": true,
+     "unit": "",
+     "unit_size": 12,
+     "unit_color": "#5a7a99",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "/",
+     "x": 240,
+     "y": 334,
+     "size": 30,
+     "color": "#5a7a99",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 0
+    },
+    {
+     "type": "value",
+     "stat": "date_mo",
+     "font": "med",
+     "x": 300,
+     "y": 304,
+     "digits": 2,
+     "decimals": 0,
+     "zero_pad": true,
+     "unit": "",
+     "unit_size": 12,
+     "unit_color": "#5a7a99",
+     "well": false
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

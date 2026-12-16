@@ -1,0 +1,121 @@
+{
+ "name": "Aurora",
+ "fonts": {
+  "clock": {
+   "file": "bahnschrift.ttf",
+   "weight": "Light",
+   "size": 96,
+   "color": "#f2fff9"
+  },
+  "val": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiLight",
+   "size": 30,
+   "color": "#f2fff9"
+  }
+ },
+ "pages": [
+  {
+   "name": "Aurora",
+   "background": {
+    "type": "gradient",
+    "color": "#03101c",
+    "color2": "#000000",
+    "style": "radial",
+    "preset": "aurora",
+    "accent": "#3dffb0"
+   },
+   "elements": [
+    {
+     "type": "clock",
+     "font": "clock",
+     "x": 112,
+     "y": 177,
+     "hours": "24"
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "val",
+     "x": 172,
+     "y": 306,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 14,
+     "unit_color": "#9effd8",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 150,
+     "y": 352,
+     "size": 13,
+     "color": "#9effd8",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 5
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "val",
+     "x": 262,
+     "y": 306,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 14,
+     "unit_color": "#9effd8",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 240,
+     "y": 352,
+     "size": 13,
+     "color": "#9effd8",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 5
+    },
+    {
+     "type": "value",
+     "stat": "ram",
+     "font": "val",
+     "x": 352,
+     "y": 306,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 14,
+     "unit_color": "#9effd8",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "RAM",
+     "x": 330,
+     "y": 352,
+     "size": 13,
+     "color": "#9effd8",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 5
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

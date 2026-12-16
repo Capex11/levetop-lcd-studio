@@ -1,0 +1,19 @@
+# build output
+studio-rs/target/
+studio-rs/target-pkg/
+build/
+dist/
+__pycache__/
+*.pyc
+*.log
+.venv/
+
+# never publish: flash dumps, vendor firmware, and anything read from one particular screen
+backups/
+dumps/
+studio_data/
+LCDStudio-data/
+*.bin
+*.rgb565
+!studio-rs/lib/*.a
+

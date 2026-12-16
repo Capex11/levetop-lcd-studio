@@ -1,0 +1,95 @@
+{
+ "name": "Synthwave",
+ "fonts": {
+  "clock": {
+   "file": "bahnschrift.ttf",
+   "weight": "Bold",
+   "size": 62,
+   "color": "#ffffff"
+  },
+  "val": {
+   "file": "bahnschrift.ttf",
+   "weight": "Bold",
+   "size": 40,
+   "color": "#ffffff"
+  }
+ },
+ "pages": [
+  {
+   "name": "Synthwave",
+   "background": {
+    "type": "gradient",
+    "color": "#14052e",
+    "color2": "#ff3d7f",
+    "style": "linear",
+    "preset": "synthwave",
+    "accent": "#ffb020"
+   },
+   "elements": [
+    {
+     "type": "clock",
+     "font": "clock",
+     "x": 156,
+     "y": 61,
+     "hours": "24"
+    },
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 150,
+     "y": 340,
+     "size": 16,
+     "color": "#3df2ff",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 6
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "val",
+     "x": 179,
+     "y": 358,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 20,
+     "unit_color": "#3df2ff",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 330,
+     "y": 340,
+     "size": 16,
+     "color": "#3df2ff",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 6
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "val",
+     "x": 359,
+     "y": 358,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 20,
+     "unit_color": "#3df2ff",
+     "well": false
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "name": "Photo + clock",
+ "fonts": {
+  "big": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 44,
+   "color": "#ffffff"
+  },
+  "med": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 36,
+   "color": "#c8e1ff"
+  },
+  "small": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 18,
+   "color": "#e1e6f5"
+  }
+ },
+ "pages": [
+  {
+   "name": "Photo",
+   "background": {
+    "type": "gradient",
+    "color": "#3a2a6a",
+    "color2": "#0a0a18",
+    "style": "linear",
+    "preset": "none"
+   },
+   "elements": [
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 90,
+     "y": 330,
+     "w": 300,
+     "h": 70,
+     "color": "#000000",
+     "width": 0,
+     "radius": 18,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "clock",
+     "font": "med",
+     "x": 105,
+     "y": 348
+    },
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 270,
+     "y": 352,
+     "size": 12,
+     "color": "#9fb0d8",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "small",
+     "x": 340,
+     "y": 356,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 13,
+     "unit_color": "#9fb0d8",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 270,
+     "y": 384,
+     "size": 12,
+     "color": "#9fb0d8",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "gpu_temp",
+     "font": "small",
+     "x": 340,
+     "y": 372,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "°",
+     "unit_size": 13,
+     "unit_color": "#9fb0d8",
+     "well": false
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

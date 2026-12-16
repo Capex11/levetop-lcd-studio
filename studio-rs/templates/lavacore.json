@@ -1,0 +1,202 @@
+{
+ "name": "Lava Core",
+ "fonts": {
+  "clock": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 40,
+   "color": "#ffb347"
+  },
+  "big": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 84,
+   "color": "#ffd24a"
+  },
+  "pct": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 26,
+   "color": "#ffb347"
+  }
+ },
+ "pages": [
+  {
+   "name": "Lava Core",
+   "background": {
+    "type": "gradient",
+    "color": "#1a0c08",
+    "color2": "#050202",
+    "style": "radial",
+    "preset": "lava"
+   },
+   "elements": [
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 166,
+     "y": 50,
+     "w": 148,
+     "h": 58,
+     "color": "#0d0503",
+     "width": 0,
+     "radius": 16,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 166,
+     "y": 50,
+     "w": 148,
+     "h": 58,
+     "color": "#ff5a14",
+     "width": 2,
+     "radius": 16,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "clock",
+     "font": "clock",
+     "x": 185,
+     "y": 61,
+     "hours": "24"
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 64,
+     "y": 128,
+     "w": 352,
+     "h": 238,
+     "color": "#0d0503",
+     "width": 0,
+     "radius": 22,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 64,
+     "y": 128,
+     "w": 352,
+     "h": 238,
+     "color": "#ff5a14",
+     "width": 3,
+     "radius": 22,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "GPU CORE",
+     "x": 240,
+     "y": 168,
+     "size": 20,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 6
+    },
+    {
+     "type": "value",
+     "stat": "gpu_temp",
+     "font": "big",
+     "x": 296,
+     "y": 182,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "°C",
+     "unit_size": 28,
+     "unit_color": "#ffb347",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 96,
+     "y": 295,
+     "size": 18,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "lm",
+     "spacing": 2
+    },
+    {
+     "type": "bar",
+     "stat": "cpu",
+     "x": 140,
+     "y": 288,
+     "w": 170,
+     "h": 14,
+     "color": "#ff3a12",
+     "color2": "#ffd24a",
+     "track": "#2a0e06",
+     "max": 100
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "pct",
+     "x": 369,
+     "y": 283,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 14,
+     "unit_color": "#ffb347",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 96,
+     "y": 335,
+     "size": 18,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "lm",
+     "spacing": 2
+    },
+    {
+     "type": "bar",
+     "stat": "gpu",
+     "x": 140,
+     "y": 328,
+     "w": 170,
+     "h": 14,
+     "color": "#ff3a12",
+     "color2": "#ffd24a",
+     "track": "#2a0e06",
+     "max": 100
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "pct",
+     "x": 369,
+     "y": 323,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 14,
+     "unit_color": "#ffb347",
+     "well": false
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "name": "Inferno HUD",
+ "fonts": {
+  "clock": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 58,
+   "color": "#ff2e17"
+  },
+  "big": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 92,
+   "color": "#ffb347"
+  },
+  "hud": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 40,
+   "color": "#ff2e17"
+  }
+ },
+ "pages": [
+  {
+   "name": "Inferno",
+   "background": {
+    "type": "gradient",
+    "color": "#160404",
+    "color2": "#000000",
+    "style": "linear",
+    "preset": "hellfire"
+   },
+   "elements": [
+    {
+     "type": "clock",
+     "font": "clock",
+     "x": 165,
+     "y": 56,
+     "hours": "24"
+    },
+    {
+     "type": "text",
+     "text": "CORE HEAT",
+     "x": 240,
+     "y": 150,
+     "size": 20,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 5
+    },
+    {
+     "type": "value",
+     "stat": "gpu_temp",
+     "font": "big",
+     "x": 302,
+     "y": 166,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "°C",
+     "unit_size": 30,
+     "unit_color": "#ffb347",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 52,
+     "y": 292,
+     "w": 376,
+     "h": 104,
+     "color": "#1a1714",
+     "width": 0,
+     "radius": 8,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 56,
+     "y": 296,
+     "w": 368,
+     "h": 96,
+     "color": "#3b3530",
+     "width": 0,
+     "radius": 6,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 56,
+     "y": 296,
+     "w": 368,
+     "h": 96,
+     "color": "#6f665b",
+     "width": 3,
+     "radius": 6,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 178,
+     "y": 300,
+     "w": 4,
+     "h": 88,
+     "color": "#1a1714",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 298,
+     "y": 300,
+     "w": 4,
+     "h": 88,
+     "color": "#1a1714",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 117,
+     "y": 322,
+     "size": 18,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "hud",
+     "x": 146,
+     "y": 338,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 18,
+     "unit_color": "#ff2e17",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 240,
+     "y": 322,
+     "size": 18,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "hud",
+     "x": 269,
+     "y": 338,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 18,
+     "unit_color": "#ff2e17",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "RAM",
+     "x": 363,
+     "y": 322,
+     "size": 18,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "ram",
+     "font": "hud",
+     "x": 392,
+     "y": 338,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 18,
+     "unit_color": "#ff2e17",
+     "well": false
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

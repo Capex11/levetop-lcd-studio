@@ -1,0 +1,145 @@
+{
+ "name": "Big CPU",
+ "fonts": {
+  "big": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 120,
+   "color": "#fff1dc"
+  },
+  "med": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 34,
+   "color": "#ffe0b0"
+  },
+  "small": {
+   "file": "bahnschrift.ttf",
+   "weight": "SemiBold",
+   "size": 30,
+   "color": "#ffe6c4"
+  }
+ },
+ "pages": [
+  {
+   "name": "CPU",
+   "background": {
+    "type": "gradient",
+    "color": "#1a1206",
+    "color2": "#050302",
+    "style": "radial",
+    "preset": "none"
+   },
+   "elements": [
+    {
+     "type": "shape",
+     "kind": "ring",
+     "x": 30,
+     "y": 30,
+     "w": 420,
+     "h": 420,
+     "color": "#3a2a10",
+     "width": 12,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "arc",
+     "x": 30,
+     "y": 30,
+     "w": 420,
+     "h": 420,
+     "color": "#ffb547",
+     "width": 12,
+     "radius": 0,
+     "start": 150,
+     "end": 390
+    },
+    {
+     "type": "text",
+     "text": "PROCESSOR",
+     "x": 240,
+     "y": 128,
+     "size": 16,
+     "color": "#c08a3a",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 6
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "big",
+     "x": 290,
+     "y": 160,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 40,
+     "unit_color": "#ffb547",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "CLOCK",
+     "x": 175,
+     "y": 330,
+     "size": 13,
+     "color": "#8a6a3a",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "cpu_ghz",
+     "font": "small",
+     "x": 196,
+     "y": 340,
+     "digits": 2,
+     "decimals": 1,
+     "zero_pad": false,
+     "unit": "GHz",
+     "unit_size": 14,
+     "unit_color": "#c08a3a",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "RAM",
+     "x": 305,
+     "y": 330,
+     "size": 13,
+     "color": "#8a6a3a",
+     "file": "bahnschrift.ttf",
+     "weight": "SemiBold",
+     "anchor": "ms",
+     "spacing": 3
+    },
+    {
+     "type": "value",
+     "stat": "ram",
+     "font": "small",
+     "x": 316,
+     "y": 340,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 14,
+     "unit_color": "#c08a3a",
+     "well": false
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

@@ -1,0 +1,335 @@
+{
+ "name": "Bunker",
+ "fonts": {
+  "clock": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 42,
+   "color": "#ffb000"
+  },
+  "val": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 40,
+   "color": "#ffb000"
+  },
+  "net": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 30,
+   "color": "#ffb000"
+  }
+ },
+ "pages": [
+  {
+   "name": "Bunker",
+   "background": {
+    "type": "gradient",
+    "color": "#4c4842",
+    "color2": "#34312c",
+    "style": "radial",
+    "preset": "bunker",
+    "accent": "#f2b705"
+   },
+   "elements": [
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 147,
+     "y": 73,
+     "w": 186,
+     "h": 64,
+     "color": "#24221e",
+     "width": 0,
+     "radius": 8,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 150,
+     "y": 76,
+     "w": 180,
+     "h": 58,
+     "color": "#0b0d09",
+     "width": 0,
+     "radius": 6,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "clock",
+     "font": "clock",
+     "x": 183,
+     "y": 87,
+     "hours": "24"
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 69,
+     "y": 157,
+     "w": 162,
+     "h": 86,
+     "color": "#24221e",
+     "width": 0,
+     "radius": 8,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 72,
+     "y": 160,
+     "w": 156,
+     "h": 80,
+     "color": "#0b0d09",
+     "width": 0,
+     "radius": 6,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 82,
+     "y": 180,
+     "size": 15,
+     "color": "#9a937f",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "val",
+     "x": 202,
+     "y": 192,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 16,
+     "unit_color": "#ffb000",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 249,
+     "y": 157,
+     "w": 162,
+     "h": 86,
+     "color": "#24221e",
+     "width": 0,
+     "radius": 8,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 252,
+     "y": 160,
+     "w": 156,
+     "h": 80,
+     "color": "#0b0d09",
+     "width": 0,
+     "radius": 6,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 262,
+     "y": 180,
+     "size": 15,
+     "color": "#9a937f",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "val",
+     "x": 382,
+     "y": 192,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 16,
+     "unit_color": "#ffb000",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 69,
+     "y": 255,
+     "w": 162,
+     "h": 86,
+     "color": "#24221e",
+     "width": 0,
+     "radius": 8,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 72,
+     "y": 258,
+     "w": 156,
+     "h": 80,
+     "color": "#0b0d09",
+     "width": 0,
+     "radius": 6,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "RAM",
+     "x": 82,
+     "y": 278,
+     "size": 15,
+     "color": "#9a937f",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "ram",
+     "font": "val",
+     "x": 202,
+     "y": 290,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 16,
+     "unit_color": "#ffb000",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 249,
+     "y": 255,
+     "w": 162,
+     "h": 86,
+     "color": "#24221e",
+     "width": 0,
+     "radius": 8,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 252,
+     "y": 258,
+     "w": 156,
+     "h": 80,
+     "color": "#0b0d09",
+     "width": 0,
+     "radius": 6,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "TEMP",
+     "x": 262,
+     "y": 278,
+     "size": 15,
+     "color": "#9a937f",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 2
+    },
+    {
+     "type": "value",
+     "stat": "gpu_temp",
+     "font": "val",
+     "x": 377,
+     "y": 290,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "°C",
+     "unit_size": 16,
+     "unit_color": "#ffb000",
+     "well": false
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 147,
+     "y": 349,
+     "w": 186,
+     "h": 62,
+     "color": "#24221e",
+     "width": 0,
+     "radius": 8,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 150,
+     "y": 352,
+     "w": 180,
+     "h": 56,
+     "color": "#0b0d09",
+     "width": 0,
+     "radius": 6,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "text",
+     "text": "NET ↓",
+     "x": 162,
+     "y": 386,
+     "size": 15,
+     "color": "#9a937f",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "lm",
+     "spacing": 1
+    },
+    {
+     "type": "value",
+     "stat": "net_down_mbs",
+     "font": "net",
+     "x": 285,
+     "y": 366,
+     "digits": 3,
+     "decimals": 1,
+     "zero_pad": false,
+     "unit": "MB/s",
+     "unit_size": 12,
+     "unit_color": "#ffb000",
+     "well": false
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

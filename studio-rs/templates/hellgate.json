@@ -1,0 +1,165 @@
+{
+ "name": "Hell Gate",
+ "fonts": {
+  "clock": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 34,
+   "color": "#ffb347"
+  },
+  "big": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 108,
+   "color": "#ff2e17"
+  },
+  "small": {
+   "file": "impact.ttf",
+   "weight": null,
+   "size": 34,
+   "color": "#ffb347"
+  }
+ },
+ "pages": [
+  {
+   "name": "Hell Gate",
+   "background": {
+    "type": "gradient",
+    "color": "#1c0a06",
+    "color2": "#040101",
+    "style": "radial",
+    "preset": "lava"
+   },
+   "elements": [
+    {
+     "type": "shape",
+     "kind": "ellipse",
+     "x": 76,
+     "y": 76,
+     "w": 328,
+     "h": 328,
+     "color": "#0b0302",
+     "width": 0,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "ring",
+     "x": 70,
+     "y": 70,
+     "w": 340,
+     "h": 340,
+     "color": "#ff5a14",
+     "width": 7,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "shape",
+     "kind": "ring",
+     "x": 88,
+     "y": 88,
+     "w": 304,
+     "h": 304,
+     "color": "#6e1606",
+     "width": 2,
+     "radius": 0,
+     "start": 0,
+     "end": 360
+    },
+    {
+     "type": "clock",
+     "font": "clock",
+     "x": 194,
+     "y": 111,
+     "hours": "24"
+    },
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 240,
+     "y": 182,
+     "size": 22,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 6
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "big",
+     "x": 317,
+     "y": 198,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 34,
+     "unit_color": "#ff2e17",
+     "well": false
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "small",
+     "x": 213,
+     "y": 315,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 18,
+     "unit_color": "#ffb347",
+     "well": false
+    },
+    {
+     "type": "value",
+     "stat": "gpu_temp",
+     "font": "small",
+     "x": 312,
+     "y": 315,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "°C",
+     "unit_size": 18,
+     "unit_color": "#ffb347",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 190,
+     "y": 368,
+     "size": 15,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 3
+    },
+    {
+     "type": "text",
+     "text": "HEAT",
+     "x": 292,
+     "y": 368,
+     "size": 15,
+     "color": "#d8c6a8",
+     "file": "impact.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 3
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "name": "Retro terminal",
+ "fonts": {
+  "big": {
+   "file": "consola.ttf",
+   "weight": null,
+   "size": 44,
+   "color": "#39ff6a"
+  },
+  "med": {
+   "file": "consola.ttf",
+   "weight": null,
+   "size": 34,
+   "color": "#39ff6a"
+  },
+  "small": {
+   "file": "consola.ttf",
+   "weight": null,
+   "size": 30,
+   "color": "#39ff6a"
+  }
+ },
+ "pages": [
+  {
+   "name": "Terminal",
+   "background": {
+    "type": "gradient",
+    "color": "#020a04",
+    "color2": "#000000",
+    "style": "radial",
+    "preset": "scanlines"
+   },
+   "elements": [
+    {
+     "type": "text",
+     "text": "> SYS.MONITOR_",
+     "x": 240,
+     "y": 112,
+     "size": 18,
+     "color": "#39ff6a",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ms",
+     "spacing": 2
+    },
+    {
+     "type": "text",
+     "text": "CPU",
+     "x": 110,
+     "y": 176,
+     "size": 22,
+     "color": "#1f8a3c",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 0
+    },
+    {
+     "type": "text",
+     "text": ".........",
+     "x": 168,
+     "y": 176,
+     "size": 22,
+     "color": "#145c28",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 0
+    },
+    {
+     "type": "value",
+     "stat": "cpu",
+     "font": "small",
+     "x": 340,
+     "y": 150,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 22,
+     "unit_color": "#1f8a3c",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "GPU",
+     "x": 110,
+     "y": 218,
+     "size": 22,
+     "color": "#1f8a3c",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 0
+    },
+    {
+     "type": "text",
+     "text": ".........",
+     "x": 168,
+     "y": 218,
+     "size": 22,
+     "color": "#145c28",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 0
+    },
+    {
+     "type": "value",
+     "stat": "gpu",
+     "font": "small",
+     "x": 340,
+     "y": 192,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 22,
+     "unit_color": "#1f8a3c",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "RAM",
+     "x": 110,
+     "y": 260,
+     "size": 22,
+     "color": "#1f8a3c",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 0
+    },
+    {
+     "type": "text",
+     "text": ".........",
+     "x": 168,
+     "y": 260,
+     "size": 22,
+     "color": "#145c28",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 0
+    },
+    {
+     "type": "value",
+     "stat": "ram",
+     "font": "small",
+     "x": 340,
+     "y": 234,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "%",
+     "unit_size": 22,
+     "unit_color": "#1f8a3c",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "TMP",
+     "x": 110,
+     "y": 302,
+     "size": 22,
+     "color": "#1f8a3c",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 0
+    },
+    {
+     "type": "text",
+     "text": ".........",
+     "x": 168,
+     "y": 302,
+     "size": 22,
+     "color": "#145c28",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 0
+    },
+    {
+     "type": "value",
+     "stat": "gpu_temp",
+     "font": "small",
+     "x": 340,
+     "y": 276,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "C",
+     "unit_size": 22,
+     "unit_color": "#1f8a3c",
+     "well": false
+    },
+    {
+     "type": "text",
+     "text": "PWR",
+     "x": 110,
+     "y": 344,
+     "size": 22,
+     "color": "#1f8a3c",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 0
+    },
+    {
+     "type": "text",
+     "text": ".........",
+     "x": 168,
+     "y": 344,
+     "size": 22,
+     "color": "#145c28",
+     "file": "consola.ttf",
+     "weight": null,
+     "anchor": "ls",
+     "spacing": 0
+    },
+    {
+     "type": "value",
+     "stat": "gpu_w",
+     "font": "small",
+     "x": 340,
+     "y": 318,
+     "digits": 3,
+     "decimals": 0,
+     "zero_pad": false,
+     "unit": "W",
+     "unit_size": 22,
+     "unit_color": "#1f8a3c",
+     "well": false
+    },
+    {
+     "type": "clock",
+     "font": "small",
+     "x": 196,
+     "y": 368
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "brightness": 63,
+  "rotate_seconds": 0
+ }
+}
